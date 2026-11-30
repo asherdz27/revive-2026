@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REVIVE 2026 – Worship Team Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div><h1 id="title">REVIVE 2026</h1><div class="meta" id="meta"></div><div class="meta" id="sum"></div></div>
+    <div class="hr"><span class="role" id="role"></span><button class="out" id="outBtn" hidden>Sign out</button></div>
+  </header>
+  <div id="notice"></div>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Search church, person, song…">
+    <button id="addBtn" class="pri" hidden>+ Slot</button>
+    <button id="copyBtn">Copy</button>
+    <button id="setBtn" title="Event settings" hidden>⚙</button>
+  </div>
+  <div class="tabs" id="tabs"><button data-v="me">My tasks</button><button data-v="timeline" class="on">Schedule</button><button data-v="stage">By stage</button><button data-v="welcomers">Welcomers</button><button data-v="refresh">Refreshments</button><button data-v="team" hidden>Team</button></div>
+  <main id="list"></main>
+</div>
+<div id="gate"></div>
+<div id="modalHost"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
