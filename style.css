@@ -126,3 +126,4 @@ button.danger{color:var(--bad)}
 .teambox{border:1px solid var(--gold);border-radius:12px;padding:5px;margin-bottom:10px;background:var(--card2)}
 .teambox .crewrow{margin-bottom:5px}.teambox .crewrow:last-child{margin-bottom:0}
 .teambox .xrow{margin:0}
+a[href^="tel:"]{color:var(--gold);font-weight:600;text-decoration-color:var(--gold)}a[href^="tel:"]:visited{color:var(--gold)}
